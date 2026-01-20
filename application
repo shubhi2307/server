@@ -1,0 +1,48 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- USERS -->
+        <mxCell id="2" value="USERS&#xa;(Web / Operators)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="450" y="20" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- LOAD BALANCER -->
+        <mxCell id="3" value="LOAD BALANCER (VM)&#xa;Nginx + Keepalived" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9ecae1;strokeColor=#3182bd;" vertex="1" parent="1">
+          <mxGeometry x="300" y="110" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="LOAD BALANCER (VM)&#xa;Nginx + Keepalived" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9ecae1;strokeColor=#3182bd;" vertex="1" parent="1">
+          <mxGeometry x="560" y="110" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- APPLICATION SERVERS -->
+        <mxCell id="5" value="APPLICATION SERVER (VM)&#xa;MES App&#xa;BI / Reports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a1d99b;strokeColor=#31a354;" vertex="1" parent="1">
+          <mxGeometry x="260" y="230" width="240" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="APPLICATION SERVER (VM)&#xa;MES App&#xa;BI / Reports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a1d99b;strokeColor=#31a354;" vertex="1" parent="1">
+          <mxGeometry x="520" y="230" width="240" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- BASIC APPLICATION SERVERS -->
+        <mxCell id="7" value="BASIC APPLICATION SERVER (VM)&#xa;ActiveMQ&#xa;Redis&#xa;ELK" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fdd0a2;strokeColor=#e6550d;" vertex="1" parent="1">
+          <mxGeometry x="260" y="370" width="240" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="BASIC APPLICATION SERVER (VM)&#xa;ActiveMQ&#xa;Redis&#xa;ELK" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fdd0a2;strokeColor=#e6550d;" vertex="1" parent="1">
+          <mxGeometry x="520" y="370" width="240" height="110" as="geometry"/>
+        </mxCell>
+
+        <!-- DATABASE -->
+        <mxCell id="9" value="ORACLE DATABASE&#xa;MASTER&#xa;(Physical Server)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dadaeb;strokeColor=#756bb1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="530" width="240" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="ORACLE DATABASE&#xa;SLAVE&#xa;(Physical Server)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dadaeb;strokeColor=#756bb1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="530" width="240" height="100" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
